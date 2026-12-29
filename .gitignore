@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Models are downloaded at runtime
+*.onnx
+*.onnx.download
+
+# Sample image from the README
+/dog.jpeg
