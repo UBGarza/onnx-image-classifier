@@ -63,7 +63,7 @@ docker build -t onnx-image-classifier .
 docker run --rm -v "${PWD}:/images:ro" onnx-image-classifier /images/dog.jpeg
 ```
 
-The model is downloaded and checked while the image is built, so running the container doesn't need access to Hugging Face. The `-v` option shares the current folder with the container so it can read your photo. These commands work in PowerShell, Bash and Zsh.
+`docker build` downloads the model from Hugging Face, verifies it, and includes it in the Docker image. After that, running the container doesn't need access to Hugging Face. The `-v` option shares the current folder with the container so it can read your photo. These commands work in PowerShell, Bash and Zsh.
 
 ## How it works
 
